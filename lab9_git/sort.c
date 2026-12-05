@@ -11,3 +11,8 @@ void sort(int a[], int n) {
         }
     }
 }
+int main() {
+    int a[] = {4, 2};
+    sort(a, 2);
+    return 0;
+}
