@@ -1,0 +1,3 @@
+[submodule "lab10_racing"]
+	path = lab10_racing
+	url = https://github.com/Cherch1l/RACING.git
